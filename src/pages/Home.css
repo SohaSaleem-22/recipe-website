@@ -1,0 +1,39 @@
+.home {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.home-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.home-header h1 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.home-header p {
+    font-size: 16px;
+    color: #888;
+}
+
+.status-msg {
+    text-align: center;
+    font-size: 16px;
+    color: #888;
+    margin: 40px 0;
+}
+
+.status-msg.error {
+    color: #e53935;
+}
+
+.recipes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
